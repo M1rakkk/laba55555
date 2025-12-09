@@ -1,0 +1,34 @@
+2025/12/09 08:30:46 [emerg] 1#1: open() "/run/nginx.pid" failed (13: Permission denied)
+2025/12/09 08:30:47 [emerg] 1#1: open() "/run/nginx.pid" failed (13: Permission denied)
+2025/12/09 08:30:47 [emerg] 1#1: open() "/run/nginx.pid" failed (13: Permission denied)
+2025/12/09 08:30:48 [emerg] 1#1: open() "/run/nginx.pid" failed (13: Permission denied)
+2025/12/09 08:30:49 [emerg] 1#1: open() "/run/nginx.pid" failed (13: Permission denied)
+2025/12/09 08:30:50 [emerg] 1#1: open() "/run/nginx.pid" failed (13: Permission denied)
+2025/12/09 08:30:54 [emerg] 1#1: open() "/run/nginx.pid" failed (13: Permission denied)
+2025/12/09 08:31:00 [emerg] 1#1: open() "/run/nginx.pid" failed (13: Permission denied)
+2025/12/09 08:31:13 [emerg] 1#1: open() "/run/nginx.pid" failed (13: Permission denied)
+2025/12/09 08:31:39 [emerg] 1#1: open() "/run/nginx.pid" failed (13: Permission denied)
+2025/12/09 08:32:30 [emerg] 1#1: open() "/run/nginx.pid" failed (13: Permission denied)
+2025/12/09 08:33:30 [emerg] 1#1: open() "/run/nginx.pid" failed (13: Permission denied)
+2025/12/09 08:34:30 [emerg] 1#1: open() "/run/nginx.pid" failed (13: Permission denied)
+2025/12/09 08:35:30 [emerg] 1#1: open() "/run/nginx.pid" failed (13: Permission denied)
+2025/12/09 08:36:31 [emerg] 1#1: open() "/run/nginx.pid" failed (13: Permission denied)
+2025/12/09 08:37:31 [emerg] 1#1: open() "/run/nginx.pid" failed (13: Permission denied)
+2025/12/09 08:38:31 [emerg] 1#1: open() "/run/nginx.pid" failed (13: Permission denied)
+2025/12/09 08:39:31 [emerg] 1#1: open() "/run/nginx.pid" failed (13: Permission denied)
+2025/12/09 08:40:31 [emerg] 1#1: open() "/run/nginx.pid" failed (13: Permission denied)
+2025/12/09 08:41:31 [emerg] 1#1: open() "/run/nginx.pid" failed (13: Permission denied)
+2025/12/09 08:42:31 [emerg] 1#1: open() "/run/nginx.pid" failed (13: Permission denied)
+2025/12/09 13:14:33 [emerg] 1#1: "server" directive is not allowed here in /etc/nginx/nginx.conf:1
+2025/12/09 13:14:33 [emerg] 1#1: "server" directive is not allowed here in /etc/nginx/nginx.conf:1
+2025/12/09 13:14:33 [emerg] 1#1: "server" directive is not allowed here in /etc/nginx/nginx.conf:1
+2025/12/09 13:14:34 [emerg] 1#1: "server" directive is not allowed here in /etc/nginx/nginx.conf:1
+2025/12/09 13:14:35 [emerg] 1#1: "server" directive is not allowed here in /etc/nginx/nginx.conf:1
+2025/12/09 13:14:36 [emerg] 1#1: "server" directive is not allowed here in /etc/nginx/nginx.conf:1
+2025/12/09 13:14:40 [emerg] 1#1: "server" directive is not allowed here in /etc/nginx/nginx.conf:1
+2025/12/09 13:14:46 [emerg] 1#1: "server" directive is not allowed here in /etc/nginx/nginx.conf:1
+2025/12/09 13:14:59 [emerg] 1#1: "server" directive is not allowed here in /etc/nginx/nginx.conf:1
+2025/12/09 13:15:41 [emerg] 1#1: "server" directive is not allowed here in /etc/nginx/nginx.conf:1
+2025/12/09 13:16:32 [emerg] 1#1: "server" directive is not allowed here in /etc/nginx/nginx.conf:1
+2025/12/09 13:17:32 [emerg] 1#1: "server" directive is not allowed here in /etc/nginx/nginx.conf:1
+2025/12/09 13:18:33 [emerg] 1#1: "server" directive is not allowed here in /etc/nginx/nginx.conf:1
